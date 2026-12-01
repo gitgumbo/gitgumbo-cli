@@ -149,7 +149,7 @@ function httpError(res, body, server) {
         `Token rejected${tag}: ${detail}. Create a new one at ${server}/settings/api.`,
         EXIT.AUTH, details);
     case 402:
-      return new CliError(`${detail}${tag}. The GitGumbo API needs a Pro or Team plan.`, EXIT.AUTH, details);
+      return new CliError(`${detail}${tag}. This GitGumbo plan does not include the API.`, EXIT.AUTH, details);
     case 404:
       return new CliError(`Not found${tag}: ${detail}`, EXIT.NOT_FOUND, details);
     case 429:

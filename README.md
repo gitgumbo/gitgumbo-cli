@@ -48,7 +48,7 @@ alias gg gitgumbo   # fish (add --save to keep it)
 
 ## Set up a token
 
-1. In GitGumbo, open **/settings/api** and create an API token. It starts with `ggb_` and is shown only once. The API needs a Pro or Team plan.
+1. In GitGumbo, open **/settings/api** and create an API token. It starts with `ggb_` and is shown only once. Every plan includes the API: Free allows 100 requests an hour, Pro 1,000.
 2. Export it:
 
 ```sh
