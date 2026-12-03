@@ -116,4 +116,4 @@ The tests stub `fetch`. `test/fixtures/openapi-responses.json` is copied from Gi
 
 ## License
 
-MIT © 2026 André Shapps
+MIT © 2026 GitGumbo
